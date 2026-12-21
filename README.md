@@ -59,6 +59,7 @@ I am a Computer Science and Information Technology engineering student with a Di
 ![C++](https://img.shields.io/badge/-C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=00ff9c&labelColor=0d1117)
 ![Java](https://img.shields.io/badge/-Java-0d1117?style=flat-square&logo=openjdk&logoColor=00ff9c&labelColor=0d1117)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00ff9c&labelColor=0d1117)
+![TypeScript](https://img.shields.io/badge/-TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00ff9c&labelColor=0d1117)
 ![Bash](https://img.shields.io/badge/-Bash-0d1117?style=flat-square&logo=gnubash&logoColor=00ff9c&labelColor=0d1117)
 ![SQL](https://img.shields.io/badge/-SQL-0d1117?style=flat-square&logo=postgresql&logoColor=00ff9c&labelColor=0d1117)
 
@@ -111,32 +112,42 @@ I am a Computer Science and Information Technology engineering student with a Di
 
 ---
 
-## Featured Projects
-
-<!-- Replace each REPO_NAME placeholder with a real public repository name. -->
+## Pinned Projects
 
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/Prathameshds/REPO_NAME_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=REPO_NAME_1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="Project 1" />
+<a href="https://github.com/Prathameshds/NetGuard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=NetGuard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="NetGuard" />
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/Prathameshds/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=REPO_NAME_2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="Project 2" />
+<a href="https://github.com/Prathameshds/RailSense-AI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=RailSense-AI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="RailSense-AI" />
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<a href="https://github.com/Prathameshds/REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=REPO_NAME_3&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="Project 3" />
+<a href="https://github.com/Prathameshds/smart-gallery-stored-xss-advisory">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=smart-gallery-stored-xss-advisory&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="smart-gallery-stored-xss-advisory" />
 </a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/Prathameshds/REPO_NAME_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=REPO_NAME_4&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="Project 4" />
+<a href="https://github.com/Prathameshds/linkurl">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=linkurl&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="linkurl" />
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/Prathameshds/LeetCode">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=LeetCode&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="LeetCode" />
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/Prathameshds/rehan-constructions">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prathameshds&repo=rehan-constructions&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c" alt="rehan-constructions" />
 </a>
 </td>
 </tr>
@@ -144,9 +155,13 @@ I am a Computer Science and Information Technology engineering student with a Di
 
 ---
 
-## GitHub Statistics
+## Contribution Activity
 
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prathameshds&theme=github-compact&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=1&hide_border=true" alt="Contribution activity graph" width="100%"/>
+
+<br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Prathameshds&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" height="170"/>
 &nbsp;
